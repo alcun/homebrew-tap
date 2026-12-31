@@ -1,6 +1,6 @@
 cask "heyra" do
-  version "0.7.0"
-  sha256 "43ada4ad3b7bddc3fdd31d79291d98ea394c016a969a72951824ecefe664f71e"
+  version "0.7.1"
+  sha256 "769edeecd8a469a3ae3da873ab3c83f6375f46f8777b6a7c3dc60dd6221b1d21"
 
   url "https://github.com/alcun/heyra-desktop/releases/download/v#{version}/Heyra.zip"
   name "Heyra"
